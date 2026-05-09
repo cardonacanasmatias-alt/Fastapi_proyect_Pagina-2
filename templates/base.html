@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block titulo %}Esteroides{% endblock %}</title>
+    <link rel="stylesheet" href="{{ url_for('static', path='CSS/style.css') }}">
+</head>
+<body>
+    <div class="container">
+ 
+        <h1 class="titulos">Esteroides anabolicos</h1>
+ 
+        <nav>
+            <a href="/">Inicio</a>
+            <a href="/Nandrolona">Nandrolona</a>
+            <a href="/Testosterona">Testosterona</a>
+            <a href="/Stanozolol">Stanozolol</a>
+            <a href="/Oxandrolona">Oxandrolona</a>
+        </nav>
+ 
+        {% block contenido %}{% endblock %}
+ 
+        <footer>
+            <p>© {{ ano_actual }} — Esteroides anabolicos</p>
+        </footer>
+ 
+    </div>
+</body>
+</html>
