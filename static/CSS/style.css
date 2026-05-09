@@ -2,7 +2,6 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    box-flex: 1;
 }
 
 body {
@@ -11,6 +10,7 @@ body {
     align-items: flex-start;
     min-height: 100vh;
     background-color: #632525;
+    font-family: Arial, sans-serif;
 }
 
 .container {
@@ -18,30 +18,32 @@ body {
     width: 100%;
     background-color: white;
     padding: 20px;
-    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
     border-radius: 8px;
     margin: 20px;
 }
 
+/* ── Títulos ── */
 .titulos {
     color: #333;
-    font-family: Arial, sans-serif;
     text-align: center;
     margin-top: 20px;
 }
 
+/* ── Nav ── */
 nav {
     display: flex;
+    flex-wrap: wrap;
     justify-content: center;
+    gap: 8px;
     margin-top: 20px;
     background-color: #f8f9fa;
-    padding: 10px 0;
+    padding: 10px;
     border-radius: 5px;
-    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
 }
 
 nav a {
-    margin: 0 15px;
     text-decoration: none;
     color: #007BFF;
     font-weight: bold;
@@ -50,41 +52,102 @@ nav a {
     transition: background-color 0.3s ease;
 }
 
-ul {
-    list-style-type: disc;
-    padding-left: 24px;
-    margin: 20px 0 20px 40px;
-    max-width: 90%;
+nav a:hover {
+    color: #0056b3;
+    background-color: #e9ecef;
 }
 
-
-
-li {
-    margin-bottom: 10px;
-    text-decoration: none;
-    text-align: left;
-    max-width: 600px;
-    margin: 10px 0 20px 40px;
-    line-height: 1.6;
-}
-
+/* ── Texto ── */
 p {
-    max-width: 600px;
+    max-width: 700px;
+    width: 100%;
     margin: 20px auto;
     font-size: 18px;
     line-height: 1.6;
     color: #555;
 }
 
-nav a:hover {
-    color: #0056b3;
-    background-color: #e9ecef;
+/* ── Listas ── */
+ul {
+    list-style-type: disc;
+    padding-left: 24px;
+    margin: 20px auto;
+    max-width: 700px;
+    width: 100%;
 }
 
+li {
+    margin-bottom: 10px;
+    line-height: 1.6;
+    color: #555;
+}
+
+/* ── Imágenes ── */
 img {
-    display: flex;
+    display: block;
     margin: 20px auto;
     max-width: 100%;
     height: auto;
     border-radius: 8px;
+}
+
+/* ── Footer ── */
+footer {
+    text-align: center;
+    margin-top: 40px;
+    padding: 15px 0;
+    border-top: 1px solid #ddd;
+    color: #888;
+    font-size: 14px;
+}
+
+/* ── Responsive: tablet ── */
+@media (max-width: 768px) {
+    .container {
+        margin: 10px;
+        padding: 15px;
+    }
+
+    p {
+        font-size: 16px;
+    }
+}
+
+/* ── Responsive: celular ── */
+@media (max-width: 600px) {
+    .container {
+        margin: 8px;
+        padding: 12px;
+        border-radius: 4px;
+    }
+
+    nav {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    nav a {
+        width: 80%;
+        text-align: center;
+    }
+
+    p {
+        font-size: 15px;
+        margin: 12px auto;
+    }
+
+    ul {
+        padding-left: 16px;
+        margin: 12px auto;
+    }
+
+    li {
+        margin-bottom: 8px;
+    }
+}
+
+ul img {
+    margin: 15px auto;
+    display: block;
+    padding-left: 0;
 }
